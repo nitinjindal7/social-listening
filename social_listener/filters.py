@@ -4,6 +4,8 @@ import re
 
 RELEVANCE_RULES = [
     ("product_mentions", ["aurora", "aurorabuds", "headphone", "earbuds", "battery", "charging"], []),
+    ("feature_pain_points", ["sound", "noise", "mic", "bluetooth", "connect", "app", "firmware"], []),
+    ("purchase_intent", ["buy", "price", "shipping", "delivery", "order", "refund", "warranty", "support"], []),
 ]
 
 _WORD_RE = re.compile(r"[a-z0-9']+")
