@@ -5,8 +5,8 @@ from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
 _analyzer = SentimentIntensityAnalyzer()
 
 # Thresholds tuned for short social comments.
-POSITIVE_THRESHOLD = 0.10
-NEGATIVE_THRESHOLD = -0.10
+POSITIVE_THRESHOLD = 0.05
+NEGATIVE_THRESHOLD = -0.05
 
 
 def score(text: str) -> dict:
