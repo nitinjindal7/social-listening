@@ -82,7 +82,7 @@ _OFFTOPIC_P = 0.10
 
 def generate(n: int = 3000, out_path: str = "data/raw/comments_sample.csv", seed: int = 7) -> pd.DataFrame:
     rng = random.Random(seed)
-    sources = ["youtube"] * 7 + ["reddit"] * 3
+    sources = ["youtube"] * 6 + ["reddit"] * 3 + ["review"] * 1
     rows = []
     base_time = datetime(2025, 11, 1)
 
