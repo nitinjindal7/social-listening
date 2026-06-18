@@ -32,3 +32,20 @@ def theme_summary(kept: pd.DataFrame) -> pd.DataFrame:
             "negative_pct": round(counts.get("negative", 0) / total * 100, 1) if total else 0.0,
         })
     return pd.DataFrame(rows).sort_values("comments", ascending=False)
+
+
+def share_of_voice(kept: pd.DataFrame) -> pd.DataFrame:
+    rows = [{"brand": "Focal Product (AuroraBuds)", "mentions": len(kept)}]
+    name_map = {
+        "competitor_apple": "Apple / AirPods",
+        "competitor_sony": "Sony",
+        "competitor_bose": "Bose",
+        "competitor_samsung": "Samsung Galaxy Buds",
+        "competitor_jbl": "JBL",
+    }
+    for key, n in kept["competitor"].value_counts().items():
+        if key and key != "":
+            rows.append({"brand": name_map.get(key, key), "mentions": int(n)})
+    df = pd.DataFrame(rows)
+    df["share_of_voice_pct"] = (df["mentions"] / df["mentions"].sum() * 100).round(1)
+    return df.sort_values("mentions", ascending=False)
