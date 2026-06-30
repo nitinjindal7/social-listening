@@ -1,0 +1,53 @@
+theme,term,count
+Battery,bud,104
+Battery,stopped,104
+Battery,charging,104
+Battery,month,104
+Battery,disappointed,104
+Battery,bud stopped,104
+Battery,stopped charging,104
+Battery,charging month,104
+Battery,month disappointed,104
+Battery,battery,87
+Battery,drains,87
+Battery,fast,87
+Battery,died,87
+Battery,hours,87
+Battery,use,87
+Delivery,shipping,86
+Delivery,took,86
+Delivery,weeks,86
+Delivery,box,86
+Delivery,crushed,86
+Delivery,shipping took,86
+Delivery,took weeks,86
+Delivery,weeks box,86
+Delivery,box crushed,86
+Quality,mic,76
+Quality,quality,76
+Quality,awful,76
+Quality,everyone,76
+Quality,says,76
+Quality,sound,76
+Quality,muffled,76
+Quality,mic quality,76
+Quality,quality awful,76
+Quality,awful everyone,76
+Quality,everyone says,76
+Quality,says sound,76
+Quality,sound muffled,76
+Support,refund,85
+Support,request,85
+Support,ignored,85
+Support,worst,85
+Support,experience,85
+Support,ever,85
+Support,refund request,85
+Support,request ignored,85
+Support,ignored worst,85
+Support,worst experience,85
+Support,experience ever,85
+Support,terrible,68
+Support,customer,68
+Support,support,68
+Support,waited,68
