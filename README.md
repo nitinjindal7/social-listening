@@ -17,3 +17,10 @@ python3 -m venv .venv
 ```
 
 Outputs land in `data/output/`.
+
+## Outputs
+
+- `scored_comments.csv` — every comment with sentiment, theme, competitor
+- `sentiment_summary.csv` — pos/neu/neg counts overall and per theme
+- `theme_summary.csv` — volume + sentiment mix per theme
+- `share_of_voice.csv` — focal product vs competitors
