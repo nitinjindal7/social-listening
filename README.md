@@ -24,3 +24,8 @@ Outputs land in `data/output/`.
 - `sentiment_summary.csv` — pos/neu/neg counts overall and per theme
 - `theme_summary.csv` — volume + sentiment mix per theme
 - `share_of_voice.csv` — focal product vs competitors
+
+## Manual audit
+
+`data/audit/audit_sample.csv` contains ~75 random rows with a blank
+`manual_label` column. Fill it in to spot-check VADER accuracy.
