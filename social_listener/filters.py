@@ -8,11 +8,6 @@ RELEVANCE_RULES = [
     ("purchase_intent", ["buy", "price", "shipping", "delivery", "order", "refund", "warranty", "support"], []),
 ]
 
-SPAM_RULES = [
-    ("giveaways_and_ads", ["giveaway", "free airpods", "promo code", "discount code", "link in bio"], []),
-    ("crypto_scam", ["crypto", "bitcoin", "forex", "investment", "dm me", "whatsapp"], []),
-]
-
 _WORD_RE = re.compile(r"[a-z0-9']+")
 
 
@@ -26,12 +21,6 @@ def _matches(text_tokens: set[str], phrases: list[str]) -> bool:
 
 def evaluate(text: str) -> dict:
     tokens = _tokens(text)
-    matched_spam = next(
-        (name for name, inc, _ in SPAM_RULES if _matches(tokens, inc)),
-        None,
-    )
-    if matched_spam:
-        return {"kept": False, "reason": f"spam:{matched_spam}"}
     matched = next(
         (name for name, inc, _ in RELEVANCE_RULES if _matches(tokens, inc)),
         None,
